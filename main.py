@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/")
 def main():
-    return {"message": "Hello Worldyyyyyyy!!!"}
+    return {"message": "Hello World!!! - updated by GitHub"}
